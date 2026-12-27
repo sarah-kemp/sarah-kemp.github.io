@@ -1,0 +1,53 @@
+---
+pagetitle: "Sarah A. Kemp | Cognitive neuroscience"
+toc: false
+page-layout: full
+---
+
+::: {.hero}
+![](images/banner.svg){fig-alt="Simulated evidence accumulation paths moving towards two decision boundaries"}
+
+![](images/sarah.jpg){.portrait fig-alt="Picture"}
+
+::: {.hero-text}
+[Sarah A. Kemp]{.name}
+
+[Postdoctoral Research Fellow · University of Tasmania & University of Amsterdam]{.role}
+
+[Google Scholar](https://scholar.google.com/citations?user=aOZfbyYAAAAJ){.pill}
+:::
+:::
+
+I'm a cognitive neuroscientist interested in how people control and adapt their actions. Imagine you are clambering over a rocky path, and you suddenly realise that the rock you have just stepped on is unstable, and is wavering under your weight. How will you adjust your footing and movement so that you don't fall?
+I study how people quickly evaluate these situations and how this behaviour is supported by the nervous system. 
+
+This is particularly important as we get older, where adaptive movement becomes critical for avoiding falls and injury. Understanding how older people adapt their steps could help us work out why some falls happen and how they might be prevented. In the lab, I study the building blocks of these movements using stopping and stepping tasks, brain imaging, muscle recordings, brain stimulation and mathematical models of decision making.
+I am open to new academic positions and collaborations, and would be happy to hear from you. To get in touch or to see my full CV, please email me at sarahannekemp(at)gmail(dot)com. 
+
+## Teaching and service
+I have ten years of teaching experience at the Bachelor and Master levels and consistently receive highly positive student evaluations. 
+I have taught a range of courses across cognitive neuroscience, psychology, quantitative methods, and education. 
+Most notably, in 2025 I co--taught a Master of Education course (University of Tasmania) with Prof. Robyn Cox, for which we received a student-nominated teaching award.
+
+
+I am also one of the organisers of the annual [Model-Based Cognitive Neuroscience Summer School](https://modelbasedneurosci.com/), held each August at the University of Amsterdam. 
+
+
+## Background
+I am currently embedded at the [Psychological Methods group](https://psyres.uva.nl/research/research-groups/programme-group-psychological-methods) at the University of Amsterdam and the [Wicking Dementia Research and Education Centre](https://mooc.utas.edu.au/) at the University of Tasmania.
+I completed my PhD at UTAS, during which I was part of the 
+[Integrative Model-Based Cognitive Neuroscience](https://www.birteforstmann.com/home)
+ group at the University of Amsterdam. Before that, I did a Masters of Cognitive Neuroscience at the Donders Institute for Cognitive Neuroimaging (Radboud University, Netherlands), in the [Intention and Action Research Group](https://www.ru.nl/en/departments/donders-centre-for-cognitive-neuroimaging/intention-and-action).
+ 
+ 
+ 
+## Selected publications
+
+- [Effector-specific corticospinal modulation is preserved in older adults during proactive stopping](https://doi.org/10.1016/j.neurobiolaging.2026.03.008). *Neurobiology of Aging*, 2026.
+- [Multi-study fMRI outlooks on subcortical BOLD responses in the stop-signal paradigm]( https://doi.org/10.7554/eLife.88652.4). *eLife*, 2025.
+- [Neuroanatomical changes in the stopping network across the adult lifespan](https://doi.org/10.1002/hbm.70240). *Human Brain Mapping*, 2025.
+- [Cortical contributions to attentional orienting and response cancellation in action stopping](https://doi.org/10.1111/psyp.70397). *Psychophysiology*, 2026.
+
+See [Google Scholar](https://scholar.google.com/citations?user=aOZfbyYAAAAJ) for a complete list of publications. 
+
+

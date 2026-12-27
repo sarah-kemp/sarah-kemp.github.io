@@ -1,0 +1,15 @@
+project:
+  type: website
+  render: ["*.qmd"]
+website:
+  title: "Sarah A. Kemp"
+  navbar:
+    right:
+      - {href: index.qmd, text: Home}
+      - research.qmd
+      - publications.qmd
+format:
+  html:
+    theme: {light: cosmo, dark: darkly}
+    css: styles.css
+    toc: true

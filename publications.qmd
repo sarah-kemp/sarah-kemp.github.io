@@ -1,0 +1,22 @@
+---
+title: "Publications"
+---
+
+\* denotes equal contribution
+
+## Preprints
+
+- **Kemp SA**, Stevenson N, Wells M, Healey R, Sturnieks DL, Lord SR, Hinder MR, Heathcote A & St George RJ (2026). Understanding age-related changes in choice stepping responses using the diffusion decision model. *PsyArXiv*. [doi:10.31234/osf.io/9y52f_v1](https://doi.org/10.31234/osf.io/9y52f_v1)
+
+## Journal articles
+
+- **Kemp SA**, Salomoni S, Bazin P-L, Pash L, St George RJ\* & Hinder MR\* (2026). Cortical contributions to attentional orienting and response cancellation in action stopping. *Psychophysiology*, 63(9), e70397. [doi:10.1111/psyp.70397](https://doi.org/10.1111/psyp.70397)
+- **Kemp SA**\* & Weber S\* (2026). Separating pause from cancel? Evaluating the pause-then-cancel model in complex stopping tasks. *Journal of Neuroscience*, 46(34), e0951252026. [doi:10.1523/JNEUROSCI.0951-25.2026](https://doi.org/10.1523/JNEUROSCI.0951-25.2026)
+- **Kemp SA**, Stevenson N, Puri R, Forstmann BU & Hinder MR (2026). Effector-specific corticospinal modulation is preserved in older adults during proactive stopping: A novel Bayesian approach. *Neurobiology of Aging*, 164, 10–18. [doi:10.1016/j.neurobiolaging.2026.03.008](https://doi.org/10.1016/j.neurobiolaging.2026.03.008)
+- Weber S, **Kemp SA** & Hinder MR (2026). Has stopping stopped making sense? Disentangling the processes elicited by complex action cancellation paradigms. *Cognitive, Affective & Behavioral Neuroscience*. [doi:10.3758/s13415-026-01440-2](https://doi.org/10.3758/s13415-026-01440-2)
+- **Kemp SA**, Bazin P-L, Miletić S, Boag RJ, Keuken MC, Hinder MR & Forstmann BU (2025). Neuroanatomical changes in the stopping network across the adult lifespan assessed with quantitative and diffusion MRI. *Human Brain Mapping*, 46(8), e70240. [doi:10.1002/hbm.70240](https://doi.org/10.1002/hbm.70240)
+- Isherwood SJS\*, **Kemp SA**\*, Miletić S, Stevenson N, Bazin P-L & Forstmann BU (2025). Multi-study fMRI outlooks on subcortical BOLD responses in the stop-signal paradigm. *eLife*, 12, RP88652. [doi:10.7554/eLife.88652](https://doi.org/10.7554/eLife.88652)
+- Healey R, Goldsworthy M, Salomoni S, Weber S, **Kemp SA**, Hinder MR & St George RJ (2024). Impaired motor inhibition during perceptual inhibition in older, but not younger adults: A psychophysiological study. *Scientific Reports*, 14(1). [doi:10.1038/s41598-024-52269-z](https://doi.org/10.1038/s41598-024-52269-z)
+- Keuken MC, Liebrand LC, Bazin P-L, Alkemade A, van Berendonk N, Groot JM, Isherwood SJS, **Kemp SA**, Lute N, Mulder MJ, Trutti AC, Caan MWA & Forstmann BU (2022). A high-resolution multi-shell 3T diffusion magnetic resonance imaging dataset as part of the Amsterdam Ultra-high field adult lifespan database (AHEAD). *Data in Brief*, 42, 1–9. [doi:10.1016/j.dib.2022.108086](https://doi.org/10.1016/j.dib.2022.108086)
+- Hinder MR, Puri R, **Kemp SA**, Waitzer S, Reissig P, Stöckel T & Fujiyama H (2018). Distinct modulation of interhemispheric inhibitory mechanisms during movement preparation reveals the influence of cognition on action control. *Cortex*, 99, 13–29. [doi:10.1016/j.cortex.2017.10.002](https://doi.org/10.1016/j.cortex.2017.10.002)
+- Puri R, Nikitenko T & **Kemp SA** (2018). Using transcranial magnetic stimulation to investigate the neural mechanisms of inhibitory control. *Journal of Neurophysiology*, 120, 1587–1590. [doi:10.1152/jn.00366.2018](https://doi.org/10.1152/jn.00366.2018)

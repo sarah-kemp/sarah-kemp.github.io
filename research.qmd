@@ -1,0 +1,23 @@
+---
+title: "Research"
+---
+
+
+## What I work on
+My research examines the cognitive and neural mechanisms of action control, and how they change across the adult lifespan. 
+I use formal cognitive models, including the diffusion decision model (DDM) and stop-signal models, fitted with Bayesian hierarchical methods. In [a recent preprint](https://doi.org/10.31234/osf.io/9y52f_v1), we fitted the DDM to choice responses made with the finger, the foot (seated) and a forward step from standing, younger and older adults. 
+The DDM allows decomposition of behaviour into latent processes, such as the rate of evidence accumulation/information processing, response caution and non-decision time (motor and sensory processing time), that mean response times alone cannot separate. We showed that these models can be successfully applied to whole-body movements, showing great potential for their use in understanding changes to adaptive movement behaviours later in life. 
+
+I use electromyography (EMG) to link these processes to their physiology, and MRI and fNIRS to link them to neural activity (see *Home > Selected publications*). Much of my work has used the stop-signal task to study how an initiated response is interrupted and how the underlying brain network changes with age. 
+I have shown that the clearest age-related changes in this network lie in the white matter connections between regions, while the regions themselves are comparatively preserved ([Kemp et al., 2025](https://doi.org/10.1002/hbm.70240)).
+
+Next, I want to bring these lines of work together, studying how older adults stop and adjust a step that is already under way. My aim is to identify which processes change with age, how they relate to falls risk, and whether they can be improved with training. Answering these questions could help to identify people at risk earlier and to design better-targeted ways of preventing falls.
+
+
+
+## Methods
+
+- **Cognitive modelling:** diffusion decision model, race models and stop-signal models, fitted with Bayesian hierarchical methods
+- **Neuroimaging:** diffusion, quantitative and functional MRI; fNIRS
+- **Physiology and stimulation:** EMG, TMS, tDCS, tACS
+
