@@ -14,6 +14,8 @@ page-layout: full
 
 [Postdoctoral Research Fellow · University of Tasmania & University of Amsterdam]{.role}
 
+[sarahannekemp (at) gmail (dot) com]{.role}
+
 [Google Scholar](https://scholar.google.com/citations?user=aOZfbyYAAAAJ){.pill}
 :::
 :::
